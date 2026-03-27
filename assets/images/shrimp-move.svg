@@ -1,0 +1,10 @@
+<svg width="320" height="220" viewBox="0 0 320 220" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="320" height="220" rx="28" fill="#FFF8EE"/>
+  <rect x="26" y="154" width="268" height="34" rx="16" fill="#D9EEFF"/>
+  <circle cx="210" cy="94" r="24" fill="#FFD7B5"/>
+  <path d="M196 118C170 120 146 132 126 152" stroke="#394A5D" stroke-width="12" stroke-linecap="round"/>
+  <path d="M172 136L104 122" stroke="#394A5D" stroke-width="12" stroke-linecap="round"/>
+  <path d="M150 152L92 170" stroke="#394A5D" stroke-width="12" stroke-linecap="round"/>
+  <path d="M94 108C76 118 64 130 58 146" stroke="#FF9058" stroke-width="8" stroke-linecap="round" stroke-dasharray="8 8"/>
+  <text x="160" y="40" text-anchor="middle" fill="#D46D42" font-size="24" font-family="PingFang SC, sans-serif">小虾滑一滑</text>
+</svg>

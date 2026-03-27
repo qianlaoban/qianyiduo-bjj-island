@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <title>钱一多的巴柔小岛</title>
+    <link rel="stylesheet" href="./styles.css">
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar">
+        <div class="brand">
+          <p class="eyebrow">iPad 互动小课堂</p>
+          <h1>钱一多的巴柔小岛</h1>
+          <p class="subtitle">
+            给 5 岁小朋友看的巴西柔术入门介绍。看图、听声音、看小影片，再玩小游戏。
+          </p>
+        </div>
+
+        <nav class="nav-pills" aria-label="主导航">
+          <button class="nav-pill active" data-target="home">开始探险</button>
+          <button class="nav-pill" data-target="story">巴柔是什么</button>
+          <button class="nav-pill" data-target="moves">基础动作</button>
+          <button class="nav-pill" data-target="quiz">互动问答</button>
+        </nav>
+
+        <section class="progress-card">
+          <p class="progress-label">今天的小任务</p>
+          <div class="progress-row" data-task-row="intro">
+            <span class="task-dot done"></span>
+            <span>看 1 段介绍</span>
+          </div>
+          <div class="progress-row" data-task-row="moves">
+            <span class="task-dot"></span>
+            <span>学 3 个动作名字</span>
+          </div>
+          <div class="progress-row" data-task-row="quiz">
+            <span class="task-dot"></span>
+            <span>答对 3 道题</span>
+          </div>
+        </section>
+      </aside>
+
+      <main class="main-panel">
+        <section class="panel active" id="home">
+          <div class="hero-card">
+            <div class="hero-copy">
+              <p class="eyebrow">欢迎上垫子</p>
+              <h2>你好，钱一多</h2>
+              <p>
+                巴西柔术不是乱打架，它更像一场聪明的身体游戏。我们会学会保护自己、跟伙伴合作，还有几个很酷的名字。
+              </p>
+              <div class="hero-actions">
+                <button class="action-button primary" data-jump="story">
+                  先听小故事
+                </button>
+                <button class="action-button" data-jump="moves">
+                  去看动作
+                </button>
+              </div>
+            </div>
+            <div class="hero-art">
+              <img src="./assets/images/welcome-dojo.svg" alt="小朋友在彩色垫子上学习巴西柔术">
+            </div>
+          </div>
+
+          <section class="choice-grid">
+            <article class="choice-card">
+              <p class="choice-kicker">看图片</p>
+              <h3>认识道服和垫子</h3>
+              <p>白色衣服叫道服，腰上会绑腰带，练习时要在软软的垫子上。</p>
+              <button class="mini-button" data-jump="story">去看看</button>
+            </article>
+            <article class="choice-card">
+              <p class="choice-kicker">看视频</p>
+              <h3>一段小影片</h3>
+              <p>先看一段很短的小影片，认识什么是巴柔和怎么安全练习。</p>
+              <button class="mini-button" data-jump="story">播放影片</button>
+            </article>
+            <article class="choice-card">
+              <p class="choice-kicker">听声音</p>
+              <h3>妈妈语音模式</h3>
+              <p>每一部分都有音频按钮，点一下就能听中文讲解。</p>
+              <button class="mini-button play-audio" data-audio="intro">
+                听开场
+              </button>
+            </article>
+          </section>
+        </section>
+
+        <section class="panel" id="story">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">第一站</p>
+              <h2>巴柔是什么</h2>
+            </div>
+            <button class="action-button play-audio" data-audio="story">
+              听这页
+            </button>
+          </div>
+
+          <div class="story-layout">
+            <article class="lesson-card">
+              <img src="./assets/images/gi-and-belt.svg" alt="道服、腰带和垫子的儿童插画">
+              <div>
+                <h3>它像什么？</h3>
+                <p>
+                  巴西柔术像"垫子上的解谜游戏"。你会学会怎么站稳、怎么翻身、怎么慢慢逃出来，不是用力乱冲。
+                </p>
+              </div>
+            </article>
+
+            <article class="lesson-card">
+              <img src="./assets/images/safety-rules.svg" alt="练习巴西柔术时的安全规则插画">
+              <div>
+                <h3>最重要的规则</h3>
+                <p>
+                  轻轻练、认真听老师、伙伴不舒服就马上停。安全比赢更重要。
+                </p>
+              </div>
+            </article>
+
+            <article class="video-card">
+              <div class="video-copy">
+                <p class="choice-kicker">小影片</p>
+                <h3>17 秒认识巴柔</h3>
+                <p>这一段会用很短的画面告诉你：巴柔是什么、怎么安全、先学什么。</p>
+              </div>
+              <video controls playsinline preload="metadata" poster="./assets/images/video-poster.svg">
+                <source src="./assets/video/bjj-intro.mp4" type="video/mp4">
+                你的浏览器暂时不支持视频播放。
+              </video>
+            </article>
+          </div>
+        </section>
+
+        <section class="panel" id="moves">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">第二站</p>
+              <h2>三个基础动作</h2>
+            </div>
+            <button class="action-button play-audio" data-audio="moves">
+              听动作介绍
+            </button>
+          </div>
+
+          <div class="move-grid">
+            <article class="move-card">
+              <img src="./assets/images/shrimp-move.svg" alt="虾行动作示意图">
+              <h3>1. 小虾滑一滑</h3>
+              <p>
+                脚踩地，屁股轻轻抬一下，身体像小虾一样往后滑。这是帮自己腾出空间的动作。
+              </p>
+            </article>
+            <article class="move-card">
+              <img src="./assets/images/bridge-move.svg" alt="小桥动作示意图">
+              <h3>2. 小桥顶一顶</h3>
+              <p>
+                躺着时用脚踩地，把小肚子顶高一点。这个动作会让你变得更有力、更稳。
+              </p>
+            </article>
+            <article class="move-card">
+              <img src="./assets/images/turtle-move.svg" alt="乌龟防守动作示意图">
+              <h3>3. 乌龟缩一缩</h3>
+              <p>
+                像小乌龟一样把身体缩好，保护头和肚子。先学会保护自己，再学别的动作。
+              </p>
+            </article>
+          </div>
+
+          <section class="listen-strip">
+            <h3>动作点读</h3>
+            <div class="audio-buttons">
+              <button class="mini-button play-audio" data-audio="shrimp">
+                听"小虾"
+              </button>
+              <button class="mini-button play-audio" data-audio="bridge">
+                听"小桥"
+              </button>
+              <button class="mini-button play-audio" data-audio="turtle">
+                听"乌龟"
+              </button>
+            </div>
+          </section>
+        </section>
+
+        <section class="panel" id="quiz">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">第三站</p>
+              <h2>互动问答</h2>
+            </div>
+            <button class="action-button play-audio" data-audio="quiz">
+              听游戏规则
+            </button>
+          </div>
+
+          <div class="quiz-shell">
+            <div class="quiz-card">
+              <p class="quiz-progress" id="quiz-progress">第 1 题 / 共 3 题</p>
+              <h3 id="quiz-question">在垫子上，我们最重要的是？</h3>
+              <div class="quiz-options" id="quiz-options"></div>
+              <p class="quiz-feedback" id="quiz-feedback" aria-live="polite"></p>
+              <button class="action-button primary" id="quiz-next" disabled>
+                下一题
+              </button>
+            </div>
+
+            <div class="sticker-card">
+              <p class="choice-kicker">奖励贴纸</p>
+              <h3>答对就点亮星星</h3>
+              <div class="sticker-row" id="sticker-row">
+                <span class="sticker">☆</span>
+                <span class="sticker">☆</span>
+                <span class="sticker">☆</span>
+              </div>
+              <p class="sticker-caption">
+                三颗星星都亮起来，就完成今天的小课堂啦。
+              </p>
+            </div>
+          </div>
+        </section>
+
+        <audio id="audio-intro" preload="metadata">
+          <source src="./assets/audio/intro.m4a" type="audio/mp4">
+        </audio>
+        <audio id="audio-story" preload="metadata">
+          <source src="./assets/audio/story.m4a" type="audio/mp4">
+        </audio>
+        <audio id="audio-moves" preload="metadata">
+          <source src="./assets/audio/moves.m4a" type="audio/mp4">
+        </audio>
+        <audio id="audio-shrimp" preload="metadata">
+          <source src="./assets/audio/shrimp.m4a" type="audio/mp4">
+        </audio>
+        <audio id="audio-bridge" preload="metadata">
+          <source src="./assets/audio/bridge.m4a" type="audio/mp4">
+        </audio>
+        <audio id="audio-turtle" preload="metadata">
+          <source src="./assets/audio/turtle.m4a" type="audio/mp4">
+        </audio>
+        <audio id="audio-quiz" preload="metadata">
+          <source src="./assets/audio/quiz.m4a" type="audio/mp4">
+        </audio>
+      </main>
+    </div>
+
+    <script src="./script.js"></script>
+  </body>
+</html>

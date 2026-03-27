@@ -1,0 +1,13 @@
+<svg width="420" height="320" viewBox="0 0 420 320" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="420" height="320" rx="30" fill="#FFF7EA"/>
+  <rect x="40" y="220" width="340" height="54" rx="22" fill="#D8F0FF"/>
+  <rect x="142" y="48" width="136" height="60" rx="18" fill="#FFFFFF" stroke="#D4E0EA" stroke-width="6"/>
+  <path d="M116 94L74 218H160L182 112" fill="#FFFFFF" stroke="#D4E0EA" stroke-width="6" stroke-linejoin="round"/>
+  <path d="M304 94L346 218H260L238 112" fill="#FFFFFF" stroke="#D4E0EA" stroke-width="6" stroke-linejoin="round"/>
+  <path d="M188 108L164 220H256L232 108" fill="#FFFFFF" stroke="#D4E0EA" stroke-width="6" stroke-linejoin="round"/>
+  <path d="M150 228H270" stroke="#FF8D5B" stroke-width="14" stroke-linecap="round"/>
+  <path d="M196 228C204 244 206 256 204 272" stroke="#FF8D5B" stroke-width="8" stroke-linecap="round"/>
+  <path d="M224 228C216 244 214 256 216 272" stroke="#FF8D5B" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="92" cy="88" r="22" fill="#FFD36C"/>
+  <text x="210" y="288" text-anchor="middle" fill="#556473" font-size="24" font-family="PingFang SC, sans-serif">道服 + 腰带 + 软垫</text>
+</svg>

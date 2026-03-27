@@ -1,0 +1,11 @@
+<svg width="320" height="220" viewBox="0 0 320 220" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="320" height="220" rx="28" fill="#FFF8F1"/>
+  <rect x="26" y="154" width="268" height="34" rx="16" fill="#DDF0D3"/>
+  <ellipse cx="160" cy="116" rx="70" ry="44" fill="#8BCB96"/>
+  <circle cx="106" cy="118" r="18" fill="#FFD7B5"/>
+  <path d="M134 116C148 130 172 136 200 130" stroke="#394A5D" stroke-width="12" stroke-linecap="round"/>
+  <path d="M138 144L118 166" stroke="#394A5D" stroke-width="12" stroke-linecap="round"/>
+  <path d="M200 144L220 166" stroke="#394A5D" stroke-width="12" stroke-linecap="round"/>
+  <path d="M234 98C248 100 260 108 268 122" stroke="#FFB36B" stroke-width="8" stroke-linecap="round" stroke-dasharray="8 8"/>
+  <text x="160" y="40" text-anchor="middle" fill="#D46D42" font-size="24" font-family="PingFang SC, sans-serif">乌龟缩一缩</text>
+</svg>

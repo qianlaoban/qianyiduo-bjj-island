@@ -1,0 +1,11 @@
+<svg width="800" height="450" viewBox="0 0 800 450" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="450" rx="36" fill="#162234"/>
+  <circle cx="146" cy="92" r="42" fill="#FFD36C"/>
+  <circle cx="674" cy="332" r="54" fill="#3E6484"/>
+  <rect x="72" y="70" width="656" height="310" rx="28" fill="#F7F1E6"/>
+  <text x="400" y="140" text-anchor="middle" fill="#D46D42" font-size="46" font-family="PingFang SC, sans-serif" font-weight="700">17 秒认识巴柔</text>
+  <text x="400" y="196" text-anchor="middle" fill="#586676" font-size="28" font-family="PingFang SC, sans-serif">什么是巴柔 · 怎么安全 · 先学什么</text>
+  <circle cx="400" cy="258" r="56" fill="#FF8D5B"/>
+  <path d="M384 230L438 258L384 286V230Z" fill="white"/>
+  <text x="400" y="342" text-anchor="middle" fill="#586676" font-size="26" font-family="PingFang SC, sans-serif">点播放按钮开始</text>
+</svg>

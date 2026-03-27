@@ -1,0 +1,26 @@
+<svg width="720" height="520" viewBox="0 0 720 520" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="720" height="520" rx="44" fill="#F8F5EE"/>
+  <circle cx="128" cy="90" r="46" fill="#FFD36C"/>
+  <circle cx="620" cy="104" r="30" fill="#9DD7FF"/>
+  <rect x="54" y="304" width="612" height="138" rx="28" fill="#D9F0FF"/>
+  <rect x="54" y="372" width="612" height="70" rx="24" fill="#A7DCF8"/>
+  <rect x="118" y="120" width="484" height="222" rx="30" fill="#FFFDF9" stroke="#D8D2C8" stroke-width="8"/>
+  <rect x="184" y="156" width="352" height="24" rx="12" fill="#F2E8DA"/>
+  <rect x="184" y="202" width="220" height="20" rx="10" fill="#F2E8DA"/>
+  <path d="M255 316C269 271 303 240 356 240C409 240 444 271 458 316" stroke="#223042" stroke-width="16" stroke-linecap="round"/>
+  <circle cx="301" cy="208" r="42" fill="#FFD7B5"/>
+  <circle cx="422" cy="208" r="42" fill="#FFD7B5"/>
+  <path d="M281 184C289 162 313 148 336 152C323 160 315 173 314 188" fill="#394A5D"/>
+  <path d="M399 182C406 160 430 147 452 152C438 160 430 173 429 188" fill="#394A5D"/>
+  <rect x="266" y="252" width="76" height="108" rx="28" fill="#FFFFFF" stroke="#D6E3EF" stroke-width="6"/>
+  <rect x="380" y="252" width="76" height="108" rx="28" fill="#FFFFFF" stroke="#D6E3EF" stroke-width="6"/>
+  <path d="M292 256L304 354" stroke="#88A3BA" stroke-width="6"/>
+  <path d="M426 256L414 354" stroke="#88A3BA" stroke-width="6"/>
+  <path d="M334 254C344 280 351 307 355 336" stroke="#6A8BB3" stroke-width="8" stroke-linecap="round"/>
+  <path d="M388 254C377 280 370 307 367 336" stroke="#6A8BB3" stroke-width="8" stroke-linecap="round"/>
+  <path d="M340 335H382" stroke="#FF9058" stroke-width="10" stroke-linecap="round"/>
+  <path d="M242 384H478" stroke="#7FC388" stroke-width="14" stroke-linecap="round"/>
+  <path d="M80 432C140 394 202 392 266 432" stroke="#FFB36B" stroke-width="12" stroke-linecap="round"/>
+  <path d="M454 432C518 392 580 394 640 432" stroke="#FFB36B" stroke-width="12" stroke-linecap="round"/>
+  <text x="360" y="94" text-anchor="middle" fill="#D46D42" font-size="34" font-family="PingFang SC, sans-serif" font-weight="700">欢迎来到巴柔小岛</text>
+</svg>
